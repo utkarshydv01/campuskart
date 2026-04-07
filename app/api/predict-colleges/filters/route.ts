@@ -1,23 +1,34 @@
 import { NextResponse } from "next/server";
-import connectDB from "@/lib/mongodb";
-import JosaaCutoff from "@/models/JosaaCutoff";
+import cutoffsData from "@/data/josaa_cutoffs.json";
+
+interface CutoffEntry {
+    branch: string;
+    state: string;
+    category: string;
+}
+
+const allCutoffs = cutoffsData as CutoffEntry[];
 
 export async function GET() {
     try {
-        await connectDB();
+        // Extract unique values from the JSON data
+        const branchSet = new Set<string>();
+        const stateSet = new Set<string>();
+        const categorySet = new Set<string>();
 
-        const [branches, states, categories] = await Promise.all([
-            JosaaCutoff.distinct("branch"),
-            JosaaCutoff.distinct("state"),
-            JosaaCutoff.distinct("category"),
-        ]);
+        for (const entry of allCutoffs) {
+            branchSet.add(entry.branch);
+            stateSet.add(entry.state);
+            categorySet.add(entry.category);
+        }
 
         return NextResponse.json({
-            branches: branches.sort(),
-            states: states.sort(),
-            categories: categories.sort(),
+            branches: Array.from(branchSet).sort(),
+            states: Array.from(stateSet).sort(),
+            categories: Array.from(categorySet).sort(),
         });
-    } catch (error: any) {
-        return NextResponse.json({ error: error.message }, { status: 500 });
+    } catch (error: unknown) {
+        const message = error instanceof Error ? error.message : "Unknown error";
+        return NextResponse.json({ error: message }, { status: 500 });
     }
 }

@@ -11,7 +11,7 @@
     "Average_Package": "8.5 LPA",
     "URL": "https://vit.ac.in",
     "logo_url": "https://logo.clearbit.com/vit.ac.in",
-    "campus_image": "/college-images/vit-vellore.jpg"
+    "campus_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/VIT_University_campus.jpg/1280px-VIT_University_campus.jpg"
   },
   {
     "Name": "SRM Institute of Science and Technology",
@@ -24,8 +24,8 @@
     "Last_Date_to_Apply": "30/05/26",
     "Average_Package": "7 LPA",
     "URL": "https://www.srmist.edu.in",
-    "logo_url": "/college-logos/srm-institute-of-science-and-technology.png",
-    "campus_image": "/college-images/srm-institute-of-science-and-technology.jpg"
+    "logo_url": "https://logo.clearbit.com/srmist.edu.in",
+    "campus_image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/SRM_University_main_building.jpg"
   },
   {
     "Name": "Manipal Institute of Technology",
@@ -38,8 +38,8 @@
     "Last_Date_to_Apply": "25/05/26",
     "Average_Package": "9 LPA",
     "URL": "https://manipal.edu/mit.html",
-    "logo_url": "/college-logos/manipal-institute-of-technology.png",
-    "campus_image": "/college-images/manipal-institute-of-technology.jpg"
+    "logo_url": "https://logo.clearbit.com/manipal.edu",
+    "campus_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/MIT_Manipal.jpg/1280px-MIT_Manipal.jpg"
   },
   {
     "Name": "Thapar Institute of Engineering and Technology",
@@ -53,7 +53,7 @@
     "Average_Package": "11 LPA",
     "URL": "https://www.thapar.edu",
     "logo_url": "https://logo.clearbit.com/thapar.edu",
-    "campus_image": "/college-images/thapar-institute-of-engineering-and-technology.jpg"
+    "campus_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Thapar_University_Patiala.jpg/1200px-Thapar_University_Patiala.jpg"
   },
   {
     "Name": "KIIT University",
@@ -67,7 +67,7 @@
     "Average_Package": "6.5 LPA",
     "URL": "https://kiit.ac.in",
     "logo_url": "https://logo.clearbit.com/kiit.ac.in",
-    "campus_image": "/college-images/kiit-university.jpg"
+    "campus_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Kalinga_Institute_of_Industrial_Technology_%28KIIT%29_Campus.jpg/1200px-Kalinga_Institute_of_Industrial_Technology_%28KIIT%29_Campus.jpg"
   },
   {
     "Name": "Shiv Nadar University",
@@ -81,7 +81,7 @@
     "Average_Package": "10.5 LPA",
     "URL": "https://snu.edu.in",
     "logo_url": "https://logo.clearbit.com/snu.edu.in",
-    "campus_image": "/college-images/shiv-nadar-university.jpg"
+    "campus_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Shiv_Nadar_University_Library.jpg/1200px-Shiv_Nadar_University_Library.jpg"
   },
   {
     "Name": "Chandigarh University",
@@ -123,7 +123,7 @@
     "Average_Package": "7.5 LPA",
     "URL": "https://www.sastra.edu",
     "logo_url": "https://logo.clearbit.com/sastra.edu",
-    "campus_image": "https://source.unsplash.com/1600x900/?SASTRA%20university%20campus%20Thanjavur%20Tamil%20Nadu"
+    "campus_image": ""
   },
   {
     "Name": "BML Munjal University",
@@ -207,7 +207,7 @@
     "Average_Package": "5.2 LPA",
     "URL": "https://www.galgotiasuniversity.edu.in",
     "logo_url": "https://logo.clearbit.com/galgotiasuniversity.edu.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Galgotias%20university%20campus%20Greater%20Noida"
+    "campus_image": ""
   },
   {
     "Name": "Sharda University",
@@ -431,7 +431,7 @@
     "Average_Package": "6.2 LPA",
     "URL": "https://www.amity.edu/mumbai",
     "logo_url": "https://logo.clearbit.com/amity.edu",
-    "campus_image": "https://source.unsplash.com/1600x900/?Amity%20university%20campus%20Mumbai%20Maharashtra"
+    "campus_image": ""
   },
   {
     "Name": "Amity University Jaipur",
@@ -445,7 +445,7 @@
     "Average_Package": "4.8 LPA",
     "URL": "https://www.amity.edu/jaipur",
     "logo_url": "https://logo.clearbit.com/amity.edu",
-    "campus_image": "https://source.unsplash.com/1600x900/?Amity%20university%20campus%20Jaipur%20Rajasthan"
+    "campus_image": ""
   },
   {
     "Name": "Jaypee Institute of Information Technology",
@@ -501,7 +501,7 @@
     "Average_Package": "3.2 LPA",
     "URL": "https://www.mewaruniversity.org",
     "logo_url": "https://logo.clearbit.com/mewaruniversity.org",
-    "campus_image": "https://source.unsplash.com/1600x900/?Mewar%20university%20campus%20Rajasthan%20India"
+    "campus_image": ""
   },
   {
     "Name": "Parul University",
@@ -571,7 +571,7 @@
     "Average_Package": "5.2 LPA",
     "URL": "https://www.jklu.edu.in",
     "logo_url": "https://logo.clearbit.com/jklu.edu.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?JK%20Lakshmipat%20university%20campus%20Jaipur%20Rajasthan"
+    "campus_image": ""
   },
   {
     "Name": "Poornima University",
@@ -641,7 +641,7 @@
     "Average_Package": "4.7 LPA",
     "URL": "https://www.reva.edu.in",
     "logo_url": "https://logo.clearbit.com/reva.edu.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?REVA%20university%20campus%20Bangalore%20Karnataka"
+    "campus_image": ""
   },
   {
     "Name": "CMR University",
@@ -669,7 +669,7 @@
     "Average_Package": "6 LPA",
     "URL": "https://presidencyuniversity.in",
     "logo_url": "https://logo.clearbit.com/presidencyuniversity.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Presidency%20university%20campus%20Bangalore%20Karnataka"
+    "campus_image": ""
   },
   {
     "Name": "Garden City University",
@@ -683,7 +683,7 @@
     "Average_Package": "3.9 LPA",
     "URL": "https://gardencity.university",
     "logo_url": "/college-logos/garden-city-university.png",
-    "campus_image": "https://source.unsplash.com/1600x900/?Garden%20City%20university%20campus%20Bangalore%20Karnataka"
+    "campus_image": ""
   },
   {
     "Name": "Adamas University",
@@ -697,7 +697,7 @@
     "Average_Package": "3.5 LPA",
     "URL": "https://adamasuniversity.ac.in",
     "logo_url": "https://logo.clearbit.com/adamasuniversity.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Adamas%20university%20campus%20Kolkata%20West%20Bengal"
+    "campus_image": ""
   },
   {
     "Name": "Techno India University",
@@ -711,7 +711,7 @@
     "Average_Package": "3.4 LPA",
     "URL": "https://technoindiauniversity.ac.in",
     "logo_url": "https://logo.clearbit.com/technoindiauniversity.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Techno%20India%20university%20campus%20Kolkata"
+    "campus_image": ""
   },
   {
     "Name": "Brainware University",
@@ -753,7 +753,7 @@
     "Average_Package": "3.6 LPA",
     "URL": "https://cutm.ac.in",
     "logo_url": "https://logo.clearbit.com/cutm.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Centurion%20university%20campus%20Bhubaneswar%20Odisha"
+    "campus_image": ""
   },
   {
     "Name": "KLE Technological University",
@@ -767,7 +767,7 @@
     "Average_Package": "5.5 LPA",
     "URL": "https://www.kletech.ac.in",
     "logo_url": "https://logo.clearbit.com/kletech.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?KLE%20university%20campus%20Hubli%20Karnataka"
+    "campus_image": ""
   },
   {
     "Name": "Sri Sri University",
@@ -809,7 +809,7 @@
     "Average_Package": "5 LPA",
     "URL": "https://www.saveetha.ac.in",
     "logo_url": "https://logo.clearbit.com/saveetha.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Saveetha%20university%20campus%20Chennai%20Tamil%20Nadu"
+    "campus_image": ""
   },
   {
     "Name": "SSN College of Engineering (Private)",
@@ -823,7 +823,7 @@
     "Average_Package": "10.5 LPA",
     "URL": "https://www.ssn.edu.in",
     "logo_url": "https://logo.clearbit.com/ssn.edu.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?SSN%20College%20Engineering%20campus%20Chennai%20Tamil%20Nadu"
+    "campus_image": ""
   },
   {
     "Name": "Karpagam Academy of Higher Education",
@@ -837,7 +837,7 @@
     "Average_Package": "3.4 LPA",
     "URL": "https://www.karpagam.edu.in",
     "logo_url": "https://logo.clearbit.com/karpagam.edu.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Karpagam%20university%20campus%20Coimbatore%20Tamil%20Nadu"
+    "campus_image": ""
   },
   {
     "Name": "Acharya Institute of Technology",
@@ -851,7 +851,7 @@
     "Average_Package": "3.8 LPA",
     "URL": "https://acharya.ac.in",
     "logo_url": "https://logo.clearbit.com/acharya.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Acharya%20Institute%20Technology%20campus%20Bangalore"
+    "campus_image": ""
   },
   {
     "Name": "New Horizon College of Engineering",
@@ -865,7 +865,7 @@
     "Average_Package": "4.2 LPA",
     "URL": "https://newhorizonindia.edu",
     "logo_url": "https://logo.clearbit.com/newhorizonindia.edu",
-    "campus_image": "https://source.unsplash.com/1600x900/?New%20Horizon%20Engineering%20campus%20Bangalore%20Karnataka"
+    "campus_image": ""
   },
   {
     "Name": "GITAM University",
@@ -879,7 +879,7 @@
     "Average_Package": "5.6 LPA",
     "URL": "https://www.gitam.edu",
     "logo_url": "https://logo.clearbit.com/gitam.edu",
-    "campus_image": "https://source.unsplash.com/1600x900/?GITAM%20university%20campus%20Visakhapatnam%20Andhra%20Pradesh"
+    "campus_image": ""
   },
   {
     "Name": "KL University",
@@ -921,7 +921,7 @@
     "Average_Package": "4.8 LPA",
     "URL": "https://anurag.edu.in",
     "logo_url": "https://logo.clearbit.com/anurag.edu.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Anurag%20university%20campus%20Hyderabad%20Telangana"
+    "campus_image": ""
   },
   {
     "Name": "Malla Reddy University",
@@ -935,7 +935,7 @@
     "Average_Package": "4 LPA",
     "URL": "https://mallareddyuniversity.ac.in",
     "logo_url": "https://logo.clearbit.com/mallareddyuniversity.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Malla%20Reddy%20university%20campus%20Hyderabad"
+    "campus_image": ""
   },
   {
     "Name": "Chitkara University",
@@ -977,7 +977,7 @@
     "Average_Package": "3.3 LPA",
     "URL": "https://sandipuniversity.edu.in",
     "logo_url": "https://logo.clearbit.com/sandipuniversity.edu.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Sandip%20university%20campus%20Nashik%20Maharashtra"
+    "campus_image": ""
   },
   {
     "Name": "Sinhgad College of Engineering (Private)",
@@ -991,7 +991,7 @@
     "Average_Package": "3.9 LPA",
     "URL": "https://www.sinhgad.edu",
     "logo_url": "https://logo.clearbit.com/sinhgad.edu",
-    "campus_image": "https://source.unsplash.com/1600x900/?Sinhgad%20College%20Engineering%20campus%20Pune%20Maharashtra"
+    "campus_image": ""
   },
   {
     "Name": "MIT ADT University",
@@ -1005,7 +1005,7 @@
     "Average_Package": "3.7 LPA",
     "URL": "https://www.mituniversity.edu.in",
     "logo_url": "https://logo.clearbit.com/mituniversity.edu.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?MIT%20ADT%20university%20campus%20Pune%20Maharashtra"
+    "campus_image": ""
   },
   {
     "Name": "Ajeenkya DY Patil University",
@@ -1033,7 +1033,7 @@
     "Average_Package": "4.2 LPA",
     "URL": "https://www.dypiiu.ac.in",
     "logo_url": "https://logo.clearbit.com/dypiiu.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?DY%20Patil%20university%20campus%20Pune%20Maharashtra"
+    "campus_image": ""
   },
   {
     "Name": "Noida International University",
@@ -1075,7 +1075,7 @@
     "Average_Package": "4.5 LPA",
     "URL": "https://shooliniuniversity.com",
     "logo_url": "https://logo.clearbit.com/shooliniuniversity.com",
-    "campus_image": "https://source.unsplash.com/1600x900/?Shoolini%20university%20campus%20Solan%20Himachal%20Pradesh"
+    "campus_image": ""
   },
   {
     "Name": "Quantum University",
@@ -1089,7 +1089,7 @@
     "Average_Package": "4 LPA",
     "URL": "https://www.quantumuniversity.edu.in",
     "logo_url": "https://logo.clearbit.com/quantumuniversity.edu.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Quantum%20university%20campus%20Roorkee%20Uttarakhand"
+    "campus_image": ""
   },
   {
     "Name": "DIT University",
@@ -1131,7 +1131,7 @@
     "Average_Package": "3.6 LPA",
     "URL": "https://indusuni.ac.in",
     "logo_url": "https://logo.clearbit.com/indusuni.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Indus%20university%20campus%20Ahmedabad%20Gujarat"
+    "campus_image": ""
   },
   {
     "Name": "Silver Oak University",
@@ -1159,7 +1159,7 @@
     "Average_Package": "3.5 LPA",
     "URL": "https://utu.ac.in",
     "logo_url": "https://logo.clearbit.com/utu.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Uka%20Tarsadia%20university%20campus%20Surat%20Gujarat"
+    "campus_image": ""
   },
   {
     "Name": "Marwadi University",
@@ -1173,7 +1173,7 @@
     "Average_Package": "4 LPA",
     "URL": "https://marwadiuniversity.ac.in",
     "logo_url": "https://logo.clearbit.com/marwadiuniversity.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Marwadi%20university%20campus%20Rajkot%20Gujarat"
+    "campus_image": ""
   },
   {
     "Name": "RK University",
@@ -1215,7 +1215,7 @@
     "Average_Package": "3.8 LPA",
     "URL": "https://giet.edu",
     "logo_url": "https://logo.clearbit.com/giet.edu",
-    "campus_image": "https://source.unsplash.com/1600x900/?GIET%20university%20campus%20Gunupur%20Odisha%20India"
+    "campus_image": ""
   },
   {
     "Name": "IMS Engineering College (Private)",
@@ -1271,7 +1271,7 @@
     "Average_Package": "4 LPA",
     "URL": "https://iilm.edu",
     "logo_url": "https://logo.clearbit.com/iilm.edu",
-    "campus_image": "https://source.unsplash.com/1600x900/?IILM%20university%20campus%20Greater%20Noida%20India"
+    "campus_image": ""
   },
   {
     "Name": "Manav Rachna University",
@@ -1313,7 +1313,7 @@
     "Average_Package": "3.2 LPA",
     "URL": "https://www.shobhituniversity.ac.in",
     "logo_url": "https://logo.clearbit.com/shobhituniversity.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Shobhit%20university%20campus%20Meerut%20Uttar%20Pradesh"
+    "campus_image": ""
   },
   {
     "Name": "SAGE University",
@@ -1327,7 +1327,7 @@
     "Average_Package": "3.5 LPA",
     "URL": "https://www.sageuniversity.edu.in",
     "logo_url": "https://logo.clearbit.com/sageuniversity.edu.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?SAGE%20university%20campus%20Indore%20Madhya%20Pradesh"
+    "campus_image": ""
   },
   {
     "Name": "LNCT University",
@@ -1341,7 +1341,7 @@
     "Average_Package": "3.5 LPA",
     "URL": "https://www.lnct.ac.in",
     "logo_url": "https://logo.clearbit.com/lnct.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?LNCT%20university%20campus%20Bhopal%20Madhya%20Pradesh"
+    "campus_image": ""
   },
   {
     "Name": "People's University Bhopal",
@@ -1369,7 +1369,7 @@
     "Average_Package": "3.5 LPA",
     "URL": "https://medicaps.ac.in",
     "logo_url": "https://logo.clearbit.com/medicaps.ac.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Medi-Caps%20university%20campus%20Indore%20Madhya%20Pradesh"
+    "campus_image": ""
   },
   {
     "Name": "ISBM University",
@@ -1439,7 +1439,7 @@
     "Average_Package": "3 LPA",
     "URL": "https://tnu.in",
     "logo_url": "https://logo.clearbit.com/tnu.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Neotia%20university%20campus%20Kolkata%20West%20Bengal"
+    "campus_image": ""
   },
   {
     "Name": "Kaziranga University",
@@ -1453,7 +1453,7 @@
     "Average_Package": "3 LPA",
     "URL": "https://www.kazirangauniversity.in",
     "logo_url": "https://logo.clearbit.com/kazirangauniversity.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Kaziranga%20university%20campus%20Jorhat%20Assam%20India"
+    "campus_image": ""
   },
   {
     "Name": "Mahindra University",
@@ -1467,6 +1467,6 @@
     "Average_Package": "7 LPA",
     "URL": "https://mahindrauniversity.edu.in",
     "logo_url": "https://logo.clearbit.com/mahindrauniversity.edu.in",
-    "campus_image": "https://source.unsplash.com/1600x900/?Mahindra%20university%20campus%20Hyderabad%20Telangana"
+    "campus_image": ""
   }
 ]

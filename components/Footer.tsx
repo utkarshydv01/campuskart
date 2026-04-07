@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { GraduationCap, MapPin, Phone, Mail } from "lucide-react";
+import Image from "next/image";
+import { MapPin, Phone, Mail, MessageCircle } from "lucide-react";
 
 export function Footer() {
     const linkSections = [
@@ -35,14 +36,19 @@ export function Footer() {
     return (
         <footer style={{ background: '#0A1628' }}>
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 lg:gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-12 lg:gap-8">
 
                     {/* Brand Column */}
                     <div className="lg:col-span-2">
                         <Link href="/" className="flex items-center gap-3 mb-5">
-                            <div className="w-10 h-10 rounded-lg flex items-center justify-center" style={{ background: 'linear-gradient(135deg, #C0392B, #E74C3C)' }}>
-                                <span className="text-white text-lg font-bold" style={{ fontFamily: "'Playfair Display', serif" }}>E</span>
-                            </div>
+                            <Image
+                                src="/elite-education-logo.png"
+                                alt="Elite Education Logo"
+                                width={44}
+                                height={44}
+                                className="rounded-lg"
+                                style={{ objectFit: 'contain' }}
+                            />
                             <span className="text-xl font-bold text-white" style={{ fontFamily: "'Playfair Display', serif" }}>
                                 Elite Education
                             </span>
@@ -56,14 +62,14 @@ export function Footer() {
                                 <MapPin className="w-4 h-4 shrink-0" />
                                 <span>New Delhi, India</span>
                             </div>
-                            <div className="flex items-center gap-2.5 text-white/40 text-sm">
+                            <a href="mailto:eliteeducation.ed@gmail.com" className="flex items-center gap-2.5 text-white/40 hover:text-white/70 transition-colors text-sm">
                                 <Mail className="w-4 h-4 shrink-0" />
-                                <span>info@eliteeducation.in</span>
-                            </div>
-                            <div className="flex items-center gap-2.5 text-white/40 text-sm">
+                                <span>eliteeducation.ed@gmail.com</span>
+                            </a>
+                            <a href="https://wa.me/917091531258" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 text-white/40 hover:text-white/70 transition-colors text-sm">
                                 <Phone className="w-4 h-4 shrink-0" />
-                                <span>+91 98765 43210</span>
-                            </div>
+                                <span>+91 70915 31258</span>
+                            </a>
                         </div>
                     </div>
 
@@ -88,6 +94,47 @@ export function Footer() {
                             </ul>
                         </div>
                     ))}
+
+                    {/* Contact Column */}
+                    <div>
+                        <h4 className="text-xs font-bold text-white uppercase tracking-[0.15em] mb-5" style={{ fontFamily: "'Source Sans 3', sans-serif" }}>
+                            Contact
+                        </h4>
+                        <ul className="space-y-3">
+                            <li>
+                                <a
+                                    href="mailto:eliteeducation.ed@gmail.com"
+                                    className="flex items-center gap-2 text-sm text-white/40 hover:text-white transition-colors group"
+                                    style={{ fontFamily: "'Source Sans 3', sans-serif" }}
+                                >
+                                    <Mail className="w-4 h-4 shrink-0 text-red-400/70 group-hover:text-red-400 transition-colors" />
+                                    Gmail
+                                </a>
+                            </li>
+                            <li>
+                                <a
+                                    href="https://wa.me/917091531258"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center gap-2 text-sm text-white/40 hover:text-white transition-colors group"
+                                    style={{ fontFamily: "'Source Sans 3', sans-serif" }}
+                                >
+                                    <MessageCircle className="w-4 h-4 shrink-0 text-green-400/70 group-hover:text-green-400 transition-colors" />
+                                    WhatsApp
+                                </a>
+                            </li>
+                            <li>
+                                <a
+                                    href="tel:+917091531258"
+                                    className="flex items-center gap-2 text-sm text-white/40 hover:text-white transition-colors group"
+                                    style={{ fontFamily: "'Source Sans 3', sans-serif" }}
+                                >
+                                    <Phone className="w-4 h-4 shrink-0 text-blue-400/70 group-hover:text-blue-400 transition-colors" />
+                                    +91 70915 31258
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
 
                 {/* Bottom Bar */}

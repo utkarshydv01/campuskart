@@ -4,6 +4,7 @@ import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { SavedProvider } from "@/components/SavedContext";
 import { Analytics } from "@vercel/analytics/react";
+import ChatWidget from "@/components/ChatWidget";
 
 export const metadata: Metadata = {
   title: "Elite Education — India's Premier College Discovery Platform",
@@ -24,6 +25,7 @@ export default function RootLayout({
           <main className="flex-1">{children}</main>
           <Footer />
         </SavedProvider>
+        <ChatWidget />
         <Analytics />
       </body>
     </html>

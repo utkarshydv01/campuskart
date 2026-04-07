@@ -1,62 +1,73 @@
 import { NextRequest, NextResponse } from "next/server";
-import connectDB from "@/lib/mongodb";
-import JosaaCutoff from "@/models/JosaaCutoff";
+import cutoffsData from "@/data/josaa_cutoffs.json";
+
+interface CutoffEntry {
+    college_name: string;
+    short_name: string;
+    branch: string;
+    category: string;
+    opening_rank: number;
+    closing_rank: number;
+    year: number;
+    round: number;
+    state: string;
+    nirf_rank?: number;
+    average_package?: string;
+    fees?: string;
+    placement_percentage?: number;
+}
+
+const allCutoffs = cutoffsData as CutoffEntry[];
 
 export async function POST(req: NextRequest) {
     try {
         const body = await req.json();
-        const { rank, category, branch, state, homeState, gender } = body;
+        const { rank, category, branch, state } = body;
 
         if (!rank || !category) {
             return NextResponse.json({ error: "Rank and category are required" }, { status: 400 });
         }
 
-        await connectDB();
-
         const userRank = parseInt(rank, 10);
 
-        // Build the MongoDB query
-        const query: Record<string, unknown> = {
-            closing_rank: { $gte: userRank },
-            category: category,
-        };
+        // Filter cutoffs from JSON data
+        let results = allCutoffs.filter((entry) => {
+            // Must match category
+            if (entry.category !== category) return false;
 
-        // Optional branch filter
-        if (branch && branch !== "All") {
-            query.branch = { $regex: branch, $options: "i" };
-        }
+            // User rank must be within the closing rank
+            if (entry.closing_rank < userRank) return false;
 
-        // Optional state filter
-        if (state && state !== "All") {
-            query.state = state;
-        }
+            // Optional branch filter
+            if (branch && branch !== "All") {
+                if (!entry.branch.toLowerCase().includes(branch.toLowerCase())) return false;
+            }
 
-        // Fetch matching cutoffs
-        const results = await JosaaCutoff.find(query)
-            .sort({ nirf_rank: 1, placement_percentage: -1, closing_rank: 1 })
-            .limit(50)
-            .lean();
+            // Optional state filter
+            if (state && state !== "All") {
+                if (entry.state !== state) return false;
+            }
 
-        // Deduplicate by college+branch (keep the best round)
+            return true;
+        });
+
+        // Deduplicate by college+branch (keep best entry)
         const seen = new Set<string>();
-        const deduplicated = results.filter((r: any) => {
+        const deduplicated = results.filter((r) => {
             const key = `${r.college_name}|${r.branch}`;
             if (seen.has(key)) return false;
             seen.add(key);
             return true;
         });
 
-        // Sort by: 1) NIRF Rank, 2) Placement %, 3) Closing rank proximity
-        const sorted = deduplicated.sort((a: any, b: any) => {
-            // NIRF rank (lower is better)
+        // Sort by: 1) NIRF Rank (asc), 2) Placement % (desc), 3) Closing rank proximity
+        const sorted = deduplicated.sort((a, b) => {
             const nirfDiff = (a.nirf_rank || 999) - (b.nirf_rank || 999);
             if (nirfDiff !== 0) return nirfDiff;
 
-            // Placement percentage (higher is better)
             const placeDiff = (b.placement_percentage || 0) - (a.placement_percentage || 0);
             if (placeDiff !== 0) return placeDiff;
 
-            // Closing rank distance from user rank (closer is better)
             return Math.abs(a.closing_rank - userRank) - Math.abs(b.closing_rank - userRank);
         });
 
@@ -66,11 +77,15 @@ export async function POST(req: NextRequest) {
             success: true,
             count: top20.length,
             totalMatches: deduplicated.length,
-            colleges: top20,
+            colleges: top20.map((c, i) => ({
+                _id: `cutoff-${i}`,
+                ...c,
+            })),
             query: { rank: userRank, category, branch, state },
         });
-    } catch (error: any) {
-        console.error("Prediction error:", error);
-        return NextResponse.json({ error: error.message }, { status: 500 });
+    } catch (error: unknown) {
+        const message = error instanceof Error ? error.message : "Unknown error";
+        console.error("Prediction error:", message);
+        return NextResponse.json({ error: message }, { status: 500 });
     }
 }

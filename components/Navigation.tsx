@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Search, Menu, X, ChevronDown } from "lucide-react";
 import { useState, useEffect } from "react";
@@ -43,10 +44,14 @@ export function Navigation() {
 
                     {/* Logo */}
                     <Link href="/" className="flex items-center gap-3 group">
-                        <div className="w-10 h-10 rounded-lg flex items-center justify-center transition-transform group-hover:scale-105"
-                            style={{ background: 'linear-gradient(135deg, #C0392B, #E74C3C)' }}>
-                            <span className="text-white text-lg font-bold" style={{ fontFamily: "'Playfair Display', serif" }}>E</span>
-                        </div>
+                        <Image
+                            src="/elite-education-logo.png"
+                            alt="Elite Education Logo"
+                            width={44}
+                            height={44}
+                            className="rounded-lg transition-transform group-hover:scale-105"
+                            style={{ objectFit: 'contain' }}
+                        />
                         <div className="flex flex-col leading-tight">
                             <span className="font-bold text-lg tracking-tight" style={{
                                 fontFamily: "'Playfair Display', serif",

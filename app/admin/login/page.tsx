@@ -3,7 +3,8 @@
 import { useState } from "react";
 import { signIn } from "next-auth/react";
 import { useRouter } from "next/navigation";
-import { Lock, Mail, Loader2, GraduationCap, Sparkles, Brain } from "lucide-react";
+import Image from "next/image";
+import { Lock, Mail, Loader2, Sparkles, Brain } from "lucide-react";
 
 export default function AdminLogin() {
     const [email, setEmail] = useState("");
@@ -51,8 +52,15 @@ export default function AdminLogin() {
             <div className="relative z-10 w-full max-w-md">
                 {/* Logo */}
                 <div className="text-center mb-8">
-                    <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-violet-600 to-cyan-500 mb-4 animate-pulse-glow">
-                        <GraduationCap className="w-8 h-8 text-white" />
+                    <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl mb-4 animate-pulse-glow">
+                        <Image
+                            src="/elite-education-logo.png"
+                            alt="Elite Education Logo"
+                            width={80}
+                            height={80}
+                            className="rounded-2xl"
+                            style={{ objectFit: 'contain' }}
+                        />
                     </div>
                     <h1 className="text-2xl font-black tracking-tight">
                         Elite <span className="text-gradient">Education</span>
